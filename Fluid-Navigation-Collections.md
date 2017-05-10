@@ -9,7 +9,14 @@ Click on the Add Collection link:
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl1.jpg?raw=true>)  
 
 Give the collection a name (1)  after tabbing out of the field the base folder appears (2) from here you add folders and/or links to the navigation collection:  
-![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl2.jpg?raw=true>)
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl2.jpg?raw=true>)  
+
+Clicking the "Add Folder" button shown above allows you to add a folder to the root of the navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl3.jpg?raw=true>)  
+NB. In this example I've added a user defined folder, you can also add a folder (and therefore it's children) to the navigation collection.  
+
+Once a folder is added click on the "Add Link" button to add in a menu item: 
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl4.jpg?raw=true>)
 
 ## Step 2 - Create Homepage Tile
 
