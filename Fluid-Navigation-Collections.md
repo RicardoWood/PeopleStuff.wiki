@@ -6,7 +6,7 @@ Created in Portal (IH) PUM Image 3 running PeopleTools 8.55.14
 Navigate to _PeopleTools > Portal > Portal Utilities > Navigation Collections_
 
 Click on the Add Collection link
-
+![](https://github.com/RicardoWood/PeopleStuff/NavColl1.jpg)
 
 ## Step 2 - Create Homepage Tile
 
