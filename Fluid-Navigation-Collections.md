@@ -36,15 +36,27 @@ Keep adding all the folders and links you require to the navigation collection:
 Navigate to _PeopleTools > Portal > Tile Wizard_  
 
 Click on the create button:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz1.jpg?raw=true>)  
 
 Give the tile and name and title, then click next:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz2.jpg?raw=true>)  
+
+Complete this page with all the details from the navigation collection just created:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz3.jpg?raw=true>)  
 
 You can alter the security assigned to the tile if you wish, once complete click next:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz4.jpg?raw=true>)  
 
 You can alter the look and feel of the tile and where the tile appears, if required, click next when done:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz5.jpg?raw=true>)  
 
 Click Publish when you're happy:
-
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/TileWiz6.jpg?raw=true>)  
 
 
 ## Step 3 - Add to Homepage
+So that's the navigation collection and tile created!  
+You can add it to a fluid homepage definition or add it to your own homepage by selecting the home button and Personalise Homepage from the action menu:  
+
+Click on the Add Tile button and select your new tile from within the PeopleSoft Applications folder:  
+
