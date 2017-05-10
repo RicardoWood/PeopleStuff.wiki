@@ -1,12 +1,15 @@
-
+# This guide will show you how to create a simple navigation collection in a Fluid PeopleSoft environment
 
 Created in Portal (IH) PUM Image 3 running PeopleTools 8.55.14
 
 ## Step 1 - Create a Navigation Collection
 Navigate to _PeopleTools > Portal > Portal Utilities > Navigation Collections_
 
-Click on the Add Collection link
-![](https://github.com/RicardoWood/PeopleStuff/NavColl1.jpg)
+Click on the Add Collection link:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl1.jpg?raw=true>)  
+
+Give the collection a name (1)  after tabbing out of the field the base folder appears (2) from here you add folders and/or links to the navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl2.jpg?raw=true>)
 
 ## Step 2 - Create Homepage Tile
 
