@@ -15,8 +15,16 @@ Clicking the "Add Folder" button shown above allows you to add a folder to the r
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl3.jpg?raw=true>)  
 NB. In this example I've added a user defined folder, you can also add a folder (and therefore it's children) to the navigation collection.  
 
-Once a folder is added click on the "Add Link" button to add in a menu item: 
-![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl4.jpg?raw=true>)
+Once a folder is added click on the "Add Link" button to add in a menu item:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl4.jpg?raw=true>)  
+
+Click on the spyglass to select the link to add to navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl5.jpg?raw=true>)  
+
+From the tree select the content reference you want to include in the navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl6.jpg?raw=true>)  
+
+Click on OK to complete adding the content reference as a link in the navigation collection:  
 
 ## Step 2 - Create Homepage Tile
 
