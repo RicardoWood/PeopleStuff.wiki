@@ -25,6 +25,12 @@ From the tree select the content reference you want to include in the navigation
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl6.jpg?raw=true>)  
 
 Click on OK to complete adding the content reference as a link in the navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl7.jpg?raw=true>)  
+
+Keep adding all the folders and links you require to the navigation collection:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl7.jpg?raw=true>)  
+
+
 
 ## Step 2 - Create Homepage Tile
 
