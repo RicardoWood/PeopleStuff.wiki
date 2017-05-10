@@ -63,8 +63,8 @@ Click on the Add Tile button and select your new tile from within the PeopleSoft
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
 
 Click on the Save and the button will appear on the selected homepage:  
-![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile3.jpg?raw=true>)  
 
 Clicking on the tile will show the navigation collection on the left pane of the page:  
-![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile4.jpg?raw=true>)  
 
