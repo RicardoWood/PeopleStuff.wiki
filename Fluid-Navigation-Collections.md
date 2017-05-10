@@ -57,6 +57,14 @@ Click Publish when you're happy:
 ## Step 3 - Add to Homepage
 So that's the navigation collection and tile created!  
 You can add it to a fluid homepage definition or add it to your own homepage by selecting the home button and Personalise Homepage from the action menu:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile1.jpg?raw=true>)  
 
 Click on the Add Tile button and select your new tile from within the PeopleSoft Applications folder:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
+
+Click on the Save and the button will appear on the selected homepage:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
+
+Clicking on the tile will show the navigation collection on the left pane of the page:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile2.jpg?raw=true>)  
 
