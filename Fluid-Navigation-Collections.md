@@ -68,3 +68,6 @@ Click on the Save and the button will appear on the selected homepage:
 Clicking on the tile will show the navigation collection on the left pane of the page:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile4.jpg?raw=true>)  
 
+
+***
+> # NB. There is a bug when using this functionality to display Query Manager and Query Viewer. To work around this set the link to open in a new window when adding these in to the navigation collection.
