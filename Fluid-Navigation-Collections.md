@@ -70,4 +70,4 @@ Clicking on the tile will show the navigation collection on the left pane of the
 
 
 ***
-> # NB. There is a bug when using this functionality to display Query Manager and Query Viewer. To work around this set the link to open in a new window when adding these in to the navigation collection.
+> # NB. There is a bug when using this functionality to display Query Manager and Query Viewer in PeopleTools 8.55.14 and .15. To work around this set the link to open in a new window when adding these in to the navigation collection. In PeopleTools 8.55.12 it seems to work.
