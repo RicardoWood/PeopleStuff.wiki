@@ -5,7 +5,7 @@ These scripts were built and tested running on a Windows Server 2012R2, interrog
 
 To start defined the html variables used to format the html page:  
 
-`$htmlHead = "<!DOCTYPE html><html><title>Server Check</title><meta name='viewport' content='width=device-width, initial-scale=1'><link rel='stylesheet' href='http://www.w3schools.com/lib/w3.css'><body class='w3-margin-bottom'>"`  
+`$htmlHead = "<!DOCTYPE html><html><title>Server Check</title><meta name='viewport' content='width=device-width, initial-scale=1'><link rel='stylesheet' href='https://www.w3schools.com/w3css/4/w3.css'><body class='w3-margin-bottom'>"`  
 `$htmlFoot = "</body></html>"`  
 `$tablePre = "<table class='w3-table-all w3-margin-bottom'>"`  
 `$tablePost = "</table>"`  
