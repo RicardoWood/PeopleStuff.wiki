@@ -68,6 +68,8 @@ Click on the Save and the button will appear on the selected homepage:
 Clicking on the tile will show the navigation collection on the left pane of the page:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/AddTile4.jpg?raw=true>)  
 
+## Step 4 - Migration  
+If you need to migrate the build to another environment then add the navigation collection folder (including child content references) in to a project in Application Designer. Also include the tile and homepage in to the project and copy the project to the target environment.  
 
 ***
 > # NB. There is a bug when using this functionality to display Query Manager and Query Viewer in PeopleTools 8.55.14 and .15. To work around this set the link to open in a new window when adding these in to the navigation collection. In PeopleTools 8.55.12 it seems to work.  
