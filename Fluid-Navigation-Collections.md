@@ -13,7 +13,8 @@ Give the collection a name (1)  after tabbing out of the field the base folder a
 
 Clicking the "Add Folder" button shown above allows you to add a folder to the root of the navigation collection:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl3.jpg?raw=true>)  
-NB. In this example I've added a user defined folder, you can also add a folder (and therefore it's children) to the navigation collection.  
+
+> In this example I've added a user defined folder, you can also add an existing folder (and therefore it's children) to the navigation collection.  
 
 Once a folder is added click on the "Add Link" button to add in a menu item:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl4.jpg?raw=true>)  
@@ -26,6 +27,8 @@ From the tree select the content reference you want to include in the navigation
 
 Click on OK to complete adding the content reference as a link in the navigation collection:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl7.jpg?raw=true>)  
+
+> If you want to add a Fluid page to your collection click on the open in new window checkbox, at this version of PeopleTools it won't display Fluid pages...classic only.
 
 Keep adding all the folders and links you require to the navigation collection:  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/NavColl8.jpg?raw=true>)  
