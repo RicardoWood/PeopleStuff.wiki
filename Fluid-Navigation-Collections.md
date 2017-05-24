@@ -74,6 +74,15 @@ Clicking on the tile will show the navigation collection on the left pane of the
 ## Step 4 - Migration  
 If you need to migrate the build to another environment then add the navigation collection folder (including child content references) in to a project in Application Designer. Also include the tile and homepage in to the project and copy the project to the target environment.  
 
+Open Application Designer and navigate to Insert > Definitions into Project...  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/images/AddtoProject1.jpg?raw=true>)  
+
+Select "Portal Registry Structures" for the Definition Type, find your navigation collection folder, select it, click on Include Children and click Insert:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/images/AddtoProject2.jpg?raw=true>)  
+
+Check that all your navigation collection folders and links are included, click on the Upgrade tab and double click on the "Portal Registry Structures" tree item:  
+![](<https://github.com/RicardoWood/PeopleStuff/blob/master/images/AddtoProject3.jpg?raw=true>)  
+
 ***
 > # NB. There is a bug when using this functionality to display Query Manager and Query Viewer in PeopleTools 8.55.14 and .15. To work around this set the link to open in a new window when adding these in to the navigation collection. In PeopleTools 8.55.12 it seems to work.  
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/images/QueryManager.jpg?raw=true>)  
