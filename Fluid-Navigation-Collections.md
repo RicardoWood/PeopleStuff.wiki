@@ -88,3 +88,5 @@ Check that all your navigation collection folders and links are included, click 
 ![](<https://github.com/RicardoWood/PeopleStuff/blob/master/images/QueryManager.jpg?raw=true>)  
 
 > Update: Oracle Support says the fix is in 8.55.16
+
+`Thanks, Rich`
