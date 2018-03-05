@@ -4,4 +4,4 @@ https://mrcmonkey.blogspot.co.uk/2018/03/elasticsearch-consuming-log-files.html
 
 Hope it helps
 
-> Rich
+`Thanks, Rich`
